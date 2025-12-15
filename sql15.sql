@@ -1,0 +1,6 @@
+-- NATURAL JION 
+-- NOT NEED TO SPECIPY THE COLLOMS WHICH ONE IS SAME IN BOTH TABLES
+
+
+SELECT orderNumber,customerNumber, customerName
+ FROM orders NATURAL JOIN customers;
